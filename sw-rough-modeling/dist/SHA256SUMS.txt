@@ -1,0 +1,2 @@
+e3e8b0b41374c46d52b0b36e452b5ea18279da1186d533254381fd0ab48a57a4  sw-rough-modeling-v0.1.0.zip
+8b32236722706e5c6030f4368011f785af9ee83bccd15b58445adb91ea92dc9e  sw-rough-modeling-skill-v0.1.0.zip
